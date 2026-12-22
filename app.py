@@ -4,12 +4,12 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "Welcome to Shop"
+    return "Welcome, login here"
 
 
 @app.route("/login")
 def login():
-    return "Login coming soon"
+    return "Login page (draft)"
 
 
 @app.route("/products")
